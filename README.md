@@ -2,4 +2,4 @@
 
 Software Engineer at **Google** (Singapore), previously **Meta**.
 
-I work on ML storage in the open for GPU and TPU, and build small, readable systems and AI projects.
+I benchmark and optimize Google Cloud storage in the open so it's never the bottleneck for AI/ML on GPUs and TPUs. Here I share small, readable systems and AI projects.
